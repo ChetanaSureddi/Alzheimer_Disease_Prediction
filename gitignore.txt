@@ -1,0 +1,25 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+env/
+.venv/
+
+# Data (ADNI should NEVER be pushed)
+data/
+*.zip
+*.nii
+*.nii.gz
+*.dcm
+*.csv
+
+# Experiment tracking
+wandb/
+
+# OS / editor
+.DS_Store
+.vscode/

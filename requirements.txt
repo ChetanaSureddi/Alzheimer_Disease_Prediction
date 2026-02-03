@@ -1,0 +1,11 @@
+torch
+monai
+numpy
+pandas
+scikit-learn
+nibabel
+pydicom
+einops
+timm
+wandb
+matplotlib
